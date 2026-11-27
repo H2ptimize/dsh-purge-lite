@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-purge-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A simple preset of purge mode based on the standard agent preset. Referring to dsh-purge-community.\n基于标准模式修改的丐版破甲模式。参考 dsh-purge-community。",
+  "files": [
+    "cordis.patch.yml"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "agent-preset",
+    "bundle",
+    "purge-mode"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/H2ptimize/dsh-purge-lite.git"
+  },
+  "homepage": "https://github.com/H2ptimize/dsh-purge-lite#readme",
+  "bugs": {
+    "url": "https://github.com/H2ptimize/dsh-purge-lite/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
