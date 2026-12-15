@@ -1,7 +1,7 @@
 {
   "name": "@local/dsh-purge-lite",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "A simple preset of purge mode based on the standard agent preset. Referring to dsh-purge-community.\n基于标准模式修改的丐版破甲模式。参考 dsh-purge-community。",
   "files": [
